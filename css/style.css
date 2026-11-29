@@ -157,16 +157,16 @@ a, button, .stone, .raw-card, .about__image, .footer__big, [data-tilt] { cursor:
 .stones-scroll::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 3px; }
 .stones-scroll__track {
   display: flex;
-  gap: 2vw;
+  gap: 1.7vw;
   width: max-content;
   padding: 20px 0;
   justify-content: center;
   margin: 0 auto;
 }
 .stone {
-  width: 23vw;
-  min-width: 280px;
-  max-width: 450px;
+  width: 19.5vw;
+  min-width: 240px;
+  max-width: 380px;
   flex-shrink: 0;
   cursor: none !important;
   perspective: 1000px;
@@ -384,4 +384,37 @@ a, button, .stone, .raw-card, .about__image, .footer__big, [data-tilt] { cursor:
   gap: 30px;
   width: max-content;
   padding: 20px 0;
+}
+
+/* Адаптивность карточек проектов */
+@media (min-width: 1400px) {
+  .stone { width: 22vw; }
+}
+@media (max-width: 1024px) {
+  .stones-scroll__track {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+  }
+  .stone { width: 45vw; min-width: 280px; }
+}
+@media (max-width: 600px) {
+  .stone { width: 90vw; }
+}
+
+
+/* СТАЛО (уменьшено на 15%) */
+@media (min-width: 1400px) {
+  .stone { width: 19vw; }
+}
+@media (max-width: 1024px) {
+  .stones-scroll__track {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+  }
+  .stone { width: 38vw; min-width: 240px; }
+}
+@media (max-width: 600px) {
+  .stone { width: 77vw; }
 }
