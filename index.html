@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICONIQ — High Jewellery</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <div class="scroll-progress"></div>
+
+  <div class="section-counter">
+    <span class="section-counter__current">01</span>
+    <span class="section-counter__total">/ 04</span>
+  </div>
+
+  <!-- НАВИГАЦИЯ -->
+  <aside class="side-nav">
+    <div class="side-nav__logo">
+      <img src="img/logo/logo_dark.png" alt="ICONIQ">
+    </div>
+    <nav class="side-nav__menu">
+      <a href="#home" class="side-nav__link" data-section="01"><span>01</span> Главная</a>
+      <a href="#projects" class="side-nav__link" data-section="02"><span>02</span> Наши проекты</a>
+      <a href="#stones" class="side-nav__link" data-section="03"><span>03</span> Камни</a>
+      <a href="#contact" class="side-nav__link" data-section="04"><span>04</span> Контакты</a>
+    </nav>
+    <div class="side-nav__footer">
+      <div class="side-nav__year">© 2026</div>
+      <div class="side-nav__scroll">SCROLL ↓</div>
+    </div>
+  </aside>
+
+  <!-- 01 / ГЛАВНАЯ -->
+  <section class="hero" id="home" data-section-id="01">
+    <div class="hero__video">
+      <video autoplay muted loop playsinline preload="auto">
+        <source src="mp4/1.MP4" type="video/mp4">
+      </video>
+    </div>
+    <div class="hero__content">
+      <h1 class="hero__title hero__title-slogan">
+        <div class="hero__logo">
+          <img src="img/logo/logo_dark.png" alt="ICONIQ">
+        </div>
+        <span class="reveal"><span class="mask"><span>Ценности,</span></span></span>
+        <span class="reveal hero__title-accent"><span class="mask"><span>превосходящие</span></span></span>
+        <span class="reveal"><span class="mask"><span>стоимость</span></span></span>
+      </h1>
+      <p class="hero__desc reveal">Более пятнадцати лет мы создаём украшения в единственном экземпляре — там, где
+        заканчивается ремесло и начинается наследие.</p>
+      <a href="#projects" class="hero__cta magnetic reveal">
+        <span>К проектам</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M7 17L17 7M17 7H7M17 7v10" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- 02 / НАШИ ПРОЕКТЫ (4 УКРАШЕНИЯ: 2, 5, 6, 4) -->
+  <section class="jewelry" id="projects" data-section-id="02">
+    <div class="section-head">
+      <div class="section-head__num reveal">02 / Наши проекты</div>
+      <h2 class="section-head__title reveal">Коллекция<br>в наличии</h2>
+      <p class="section-head__text reveal">Готовые работы наших мастеров. Каждое изделие существует в единственном
+        экземпляре и создавалось вручную с соблюдением стандартов High Jewellery.</p>
+    </div>
+
+    <div class="stones-scroll">
+      <div class="stones-scroll__track">
+
+        <!-- 2. Браслет с сапфирами и чёрными бриллиантами -->
+        <article class="stone" data-tilt>
+          <div class="stone__img">
+            <video class="stone__video" muted loop playsinline preload="metadata" poster="img/projects/2.jpg">
+              <source src="mp4/1.MP4" type="video/mp4">
+            </video>
+            <div class="stone__shutters">
+              <div class="stone__shutter-left"><img src="img/projects/2.jpg" alt="Браслет с сапфирами"></div>
+              <div class="stone__shutter-right"><img src="img/projects/2.jpg" alt="Браслет с сапфирами"></div>
+            </div>
+          </div>
+          <div class="stone__meta">
+            <div class="stone__tag">Sapphire · Black Diamond</div>
+            <h3 class="stone__name">Браслет с сапфирами и чёрными бриллиантами</h3>
+            <p class="stone__desc">Белое золото, сапфиры, чёрные бриллианты</p>
+          </div>
+        </article>
+
+        <!-- 5. Кольцо с сапфиром и бриллиантами -->
+        <article class="stone" data-tilt>
+          <div class="stone__img">
+            <video class="stone__video" muted loop playsinline preload="metadata" poster="img/projects/5.jpg">
+              <source src="mp4/1.MP4" type="video/mp4">
+            </video>
+            <div class="stone__shutters">
+              <div class="stone__shutter-left"><img src="img/projects/5.jpg" alt="Кольцо с сапфиром"></div>
+              <div class="stone__shutter-right"><img src="img/projects/5.jpg" alt="Кольцо с сапфиром"></div>
+            </div>
+          </div>
+          <div class="stone__meta">
+            <div class="stone__tag">Sapphire · Diamond</div>
+            <h3 class="stone__name">Кольцо с сапфиром и бриллиантами</h3>
+            <p class="stone__desc">Голубой сапфир, бриллиантовая оправа</p>
+          </div>
+        </article>
+
+        <!-- 6. Браслет с белыми опалами и бриллиантами -->
+        <article class="stone" data-tilt>
+          <div class="stone__img">
+            <video class="stone__video" muted loop playsinline preload="metadata" poster="img/projects/6.jpg">
+              <source src="mp4/1.MP4" type="video/mp4">
+            </video>
+            <div class="stone__shutters">
+              <div class="stone__shutter-left"><img src="img/projects/6.jpg" alt="Браслет с опалами"></div>
+              <div class="stone__shutter-right"><img src="img/projects/6.jpg" alt="Браслет с опалами"></div>
+            </div>
+          </div>
+          <div class="stone__meta">
+            <div class="stone__tag">Opal · Diamond</div>
+            <h3 class="stone__name">Браслет с белыми опалами и бриллиантами</h3>
+            <p class="stone__desc">Белые опалы, бриллианты, белое золото</p>
+          </div>
+        </article>
+
+        <!-- 4. Кольцо с изумрудом и бриллиантами -->
+        <article class="stone" data-tilt>
+          <div class="stone__img">
+            <video class="stone__video" muted loop playsinline preload="metadata" poster="img/projects/4.jpg">
+              <source src="mp4/1.MP4" type="video/mp4">
+            </video>
+            <div class="stone__shutters">
+              <div class="stone__shutter-left"><img src="img/projects/4.jpg" alt="Кольцо с изумрудом"></div>
+              <div class="stone__shutter-right"><img src="img/projects/4.jpg" alt="Кольцо с изумрудом"></div>
+            </div>
+          </div>
+          <div class="stone__meta">
+            <div class="stone__tag">Emerald · Diamond</div>
+            <h3 class="stone__name">Кольцо с изумрудом и бриллиантами</h3>
+            <p class="stone__desc">Изумруд огранки emerald cut, бриллианты</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 / ДРАГОЦЕННЫЕ КАМНИ (4 ШТ, БЕЗ ОПИСАНИЯ) -->
+  <section class="raw-stones" id="stones" data-section-id="03">
+    <div class="section-head">
+      <div class="section-head__num reveal">03 / Драгоценные камни</div>
+      <h2 class="section-head__title reveal">Драгоценные<br>камни</h2>
+      <p class="section-head__text reveal">Натуральные минералы и кристаллы, которые мы отбираем лично. Каждый камень
+        проходит геммологическую экспертизу и имеет сертификат происхождения.</p>
+    </div>
+
+    <div class="raw-stones__grid">
+      <!-- 1. Шерлогорский Аквамарин -->
+      <article class="raw-card reveal">
+        <div class="raw-card__img">
+          <img src="img/hero/1.jpg" alt="Шерлогорский Аквамарин">
+          <div class="raw-card__overlay"></div>
+        </div>
+        <div class="raw-card__info">
+          <h3 class="raw-card__title">Шерлогорский Аквамарин</h3>
+        </div>
+      </article>
+
+      <!-- 2. Турмалин Рубелит -->
+      <article class="raw-card reveal">
+        <div class="raw-card__img">
+          <img src="img/hero/2.jpg" alt="Турмалин Рубелит">
+          <div class="raw-card__overlay"></div>
+        </div>
+        <div class="raw-card__info">
+          <h3 class="raw-card__title">Турмалин Рубелит</h3>
+        </div>
+      </article>
+
+      <!-- 3. Танзанит негретый -->
+      <article class="raw-card reveal">
+        <div class="raw-card__img">
+          <img src="img/hero/3.jpg" alt="Танзанит негретый">
+          <div class="raw-card__overlay"></div>
+        </div>
+        <div class="raw-card__info">
+          <h3 class="raw-card__title">Танзанит негретый</h3>
+        </div>
+      </article>
+
+      <!-- 4. Розовый Турмалин -->
+      <article class="raw-card reveal">
+        <div class="raw-card__img">
+          <img src="img/hero/4.jpg" alt="Розовый Турмалин">
+          <div class="raw-card__overlay"></div>
+        </div>
+        <div class="raw-card__info">
+          <h3 class="raw-card__title">Розовый Турмалин</h3>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ДОБРО ПОЖАЛОВАТЬ В ICONIQ -->
+  <section class="about">
+    <div class="about__image reveal">
+      <img src="img/welcom/1.jpg" alt="Мастер ICONIQ">
+    </div>
+    <div class="about__content">
+      <div class="section-head__num reveal">Добро пожаловать<br>в ICONIQ</div>
+      <h2 class="about__title reveal">Искусство,<br>созданное вручную</h2>
+      <p class="reveal">Каждое наше украшение – уникально. Путь от идеи до воплощения – эскизы, моделирование,
+        прототипирование, создание финального варианта – работа команды высококлассных мастеров и ювелирных дизайнеров.
+      </p>
+      <p class="reveal">Каждое изделие создается в соответствии с мировыми стандартами, принятыми в категории High
+        Jewellery. Качество и эксклюзив для нас – не слова в рекламной брошюре, а результат более чем полутора десятков
+        лет опыта и напряжённой профессиональной работы.</p>
+      <p class="reveal">Исключительное внимание к проработке идеи, бескомпромиссность к качеству и эстетике создаваемых
+        нами изделий позволяют нам в полной мере гордиться результатами нашей работы.</p>
+    </div>
+  </section>
+
+  <!-- ЧЕТЫРЕ ЭТАПА -->
+  <section class="process">
+    <div class="section-head">
+      <div class="section-head__num reveal">Четыре этапа<br>рождения украшения</div>
+      <h2 class="section-head__title reveal">От идеи<br>до воплощения</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline__line">
+        <div class="timeline__line-fill"></div>
+      </div>
+
+      <div class="timeline__item">
+        <div class="timeline__num" data-count="01">00</div>
+        <div class="timeline__body">
+          <h3>Идея</h3>
+          <p>Обсуждение концепции и видения будущего украшения с Заказчиком. Пожелания по камням, стилистике,
+            планируемому бюджету.</p>
+        </div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__num" data-count="02">00</div>
+        <div class="timeline__body">
+          <h3>Дизайн</h3>
+          <p>Этап эскизов и 3D-моделирования — идея развивается, уточняется, выкристаллизовывается и финализируется.</p>
+        </div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__num" data-count="03">00</div>
+        <div class="timeline__body">
+          <h3>Прототип</h3>
+          <p>Создание прототипа из воска либо титана — необходимый этап для конструктивно сложных украшений.</p>
+        </div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__num" data-count="04">00</div>
+        <div class="timeline__body">
+          <h3>Реализация</h3>
+          <p>Этап создания украшения из драгоценных материалов — литьё, сборка, закрепа камней и финальная полировка.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 / КОНТАКТЫ -->
+  <footer class="footer" id="contact" data-section-id="04">
+    <div class="footer__top">
+      <div class="footer__col">
+        <div class="footer__big">
+          <img src="img/logo/logo_light.png" alt="ICONIQ" class="footer-logo">
+        </div>
+      </div>
+      <div class="footer__col">
+        <div class="footer__label">Контакты</div>
+        <a href="mailto:info@iconiq-art.ru" class="footer__link magnetic">info@iconiq-art.ru</a>
+        <a href="tel:+70000000000" class="footer__link magnetic">+7 (000) 000-00-00</a>
+      </div>
+      <div class="footer__col">
+        <div class="footer__label">Навигация</div>
+        <a href="#home" class="footer__link magnetic">Главная</a>
+        <a href="#projects" class="footer__link magnetic">Наши проекты</a>
+        <a href="#stones" class="footer__link magnetic">Камни</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 ICONIQ</span>
+      <span>High Jewellery · Made with care</span>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
