@@ -146,6 +146,7 @@ a, button, .stone, .raw-card, .about__image, .footer__big, [data-tilt] { cursor:
 
 /* === 02 / НАШИ ПРОЕКТЫ === */
 .jewelry { background: var(--bg-2); }
+
 .stones-scroll {
   overflow-x: auto;
   overflow-y: hidden;
@@ -155,18 +156,17 @@ a, button, .stone, .raw-card, .about__image, .footer__big, [data-tilt] { cursor:
 }
 .stones-scroll::-webkit-scrollbar { height: 6px; }
 .stones-scroll::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 3px; }
+
 .stones-scroll__track {
   display: flex;
-  gap: 1.7vw;
-  width: max-content;
+  gap: 2vw;
   padding: 20px 0;
   justify-content: center;
   margin: 0 auto;
 }
+
 .stone {
-  width: 19.5vw;
-  min-width: 240px;
-  max-width: 380px;
+  width: 22vw;
   flex-shrink: 0;
   cursor: none !important;
   perspective: 1000px;
@@ -417,4 +417,58 @@ a, button, .stone, .raw-card, .about__image, .footer__big, [data-tilt] { cursor:
 }
 @media (max-width: 600px) {
   .stone { width: 77vw; }
+}
+
+
+/* === АДАПТИВ ПОД РАЗНЫЕ МОНИТОРЫ === */
+
+/* 2K мониторы (2560px+) */
+@media (min-width: 2500px) {
+  .stone { width: 20vw; }
+  .stones-scroll__track { gap: 1.5vw; }
+}
+
+/* Full HD (1920px) */
+@media (min-width: 1900px) and (max-width: 2499px) {
+  .stone { width: 22vw; }
+  .stones-scroll__track { gap: 1.8vw; }
+}
+
+/* MacBook Pro 16" / большие ноутбуки (1700-1900px) */
+@media (min-width: 1700px) and (max-width: 1899px) {
+  .stone { width: 23vw; }
+  .stones-scroll__track { gap: 2vw; }
+}
+
+/* MacBook Pro 14" (1500-1700px) */
+@media (min-width: 1500px) and (max-width: 1699px) {
+  .stone { width: 24vw; }
+  .stones-scroll__track { gap: 2vw; }
+}
+
+/* MacBook Air 13" / стандартные ноутбуки (1300-1500px) */
+@media (min-width: 1300px) and (max-width: 1499px) {
+  .stone { width: 24vw; }
+  .stones-scroll__track { gap: 1.5vw; }
+}
+
+/* Маленькие ноутбуки (1100-1300px) */
+@media (min-width: 1100px) and (max-width: 1299px) {
+  .stone { width: 30vw; }
+  .stones-scroll__track { gap: 1.5vw; }
+}
+
+/* Планшеты (768-1100px) */
+@media (max-width: 1099px) {
+  .stones-scroll__track {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .stone { width: 45vw; }
+}
+
+/* Мобильные (до 768px) */
+@media (max-width: 768px) {
+  .stone { width: 85vw; }
+  .stones-scroll__track { gap: 20px; }
 }
