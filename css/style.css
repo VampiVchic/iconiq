@@ -146,11 +146,31 @@ a, button, .stone, .raw-card, .about__image, .footer__big, [data-tilt] { cursor:
 
 /* === 02 / НАШИ ПРОЕКТЫ === */
 .jewelry { background: var(--bg-2); }
-.stones-scroll { overflow-x: auto; overflow-y: hidden; padding: 0 5vw 80px; scrollbar-width: thin; scrollbar-color: var(--accent) transparent; }
+.stones-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0 5vw 80px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent) transparent;
+}
 .stones-scroll::-webkit-scrollbar { height: 6px; }
 .stones-scroll::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 3px; }
-.stones-scroll__track { display: flex; gap: 30px; width: max-content; padding: 20px 0; }
-.stone { width: 340px; flex-shrink: 0; cursor: none !important; perspective: 1000px; }
+.stones-scroll__track {
+  display: flex;
+  gap: 2vw;
+  width: max-content;
+  padding: 20px 0;
+  justify-content: center;
+  margin: 0 auto;
+}
+.stone {
+  width: 23vw;
+  min-width: 280px;
+  max-width: 450px;
+  flex-shrink: 0;
+  cursor: none !important;
+  perspective: 1000px;
+}
 .stone__img { position: relative; aspect-ratio: 3/4; overflow: hidden; background: #000; margin-bottom: 20px; }
 .stone__video { position: absolute; top: 50%; left: 50%; min-width: 100%; min-height: 100%; width: auto; height: auto; transform: translate(-50%, -50%); object-fit: cover; z-index: 0; }
 .stone__shutters { position: absolute; inset: 0; z-index: 1; display: flex; }
