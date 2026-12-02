@@ -468,7 +468,7 @@ button,
   min-height: 100%;
   width: auto;
   height: auto;
-  transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%) scale(0.45);
   object-fit: cover;
   z-index: 0;
 }
@@ -521,24 +521,9 @@ button,
   filter: grayscale(0);
 }
 
-.stone__img::after {
-  content: '▶';
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%) scale(0);
-  z-index: 2;
-  font-size: 2rem;
-  color: var(--accent);
-  opacity: 0;
-  transition: all 0.5s cubic-bezier(0.77, 0, 0.175, 1) 0.3s;
-  pointer-events: none;
-}
 
-.stone:hover .stone__img::after {
-  transform: translate(-50%, -50%) scale(1);
-  opacity: 1;
-}
+
+
 
 .stone__tag {
   font-size: 0.7rem;
