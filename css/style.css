@@ -171,7 +171,7 @@ button,
   gap: 6px;
   text-decoration: none;
   color: var(--text);
-  font-size: 0.7rem;
+  font-size: 0.85rem;
   letter-spacing: 1px;
   text-transform: uppercase;
   transition: all 0.3s;
@@ -196,7 +196,7 @@ button,
 }
 
 .side-nav__link span {
-  font-size: 0.6rem;
+  font-size: 0.9rem;
   color: var(--muted);
   transition: color 0.3s;
 }
@@ -216,7 +216,7 @@ button,
   flex-direction: column;
   gap: 15px;
   align-items: center;
-  font-size: 0.6rem;
+  font-size: 0.8rem;
   letter-spacing: 2px;
   color: var(--muted);
 }
@@ -286,9 +286,14 @@ button,
 }
 
 .hero__title {
-  font-size: clamp(3rem, 6.5vw, 6rem);
+  font-size: clamp(3rem, 6.5vw, 5.2rem);
   line-height: 0.95;
   margin-bottom: 40px;
+}
+
+.hero__title > span:nth-child(1),
+.hero__title > span:nth-child(3) {
+  font-size:5.6rem;
 }
 
 .hero__title>span {
@@ -308,7 +313,7 @@ button,
 .hero__title-accent {
   font-style: italic;
   color: var(--accent);
-  padding-left: 20px;
+  padding-left: 10px;
 }
 
 .hero__desc {
@@ -1110,6 +1115,8 @@ button,
     letter-spacing: 0.02em;
   }
 }
+
+
 
 /* Логотип в hero — белый png делаем оливковым */
 .hero-logo {
