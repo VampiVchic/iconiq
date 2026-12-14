@@ -859,6 +859,7 @@ button,
   color: var(--accent);
   font-weight: 300;
   line-height: 1;
+  font-style: normal;
   text-align: right;
   transition: transform 0.4s;
 }
