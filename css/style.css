@@ -1266,6 +1266,10 @@ button,
     width: 25vw;
   }
 
+.hero__title > span.hero__title-accent {
+  font-size: clamp(2.4rem, 5.4vw, 5rem);  /* чуть меньше, чтобы влезало в одну строку */
+}
+
       .section-head {
       max-width: 87vw;
 }
@@ -1294,7 +1298,9 @@ button,
       max-width: 87vw;
 }
 
-
+.hero__title > span.hero__title-accent {
+  font-size: clamp(2.4rem, 5.4vw, 5rem);  /* чуть меньше, чтобы влезало в одну строку */
+}
 
 }
 
@@ -1318,7 +1324,9 @@ button,
       max-width: 87vw;
 }
 
-
+.hero__title > span.hero__title-accent {
+  font-size: clamp(2.4rem, 5.4vw, 5rem);  /* чуть меньше, чтобы влезало в одну строку */
+}
 
 }
 
