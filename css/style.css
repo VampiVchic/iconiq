@@ -1263,7 +1263,7 @@ button,
   }
 
   .hero__logo img {
-    width: 25vw;
+    width: 66vw;
   }
 
 .hero__title > span.hero__title-accent {
@@ -1286,9 +1286,7 @@ button,
     gap: 1.5vw;
   }
 
-  .hero__logo img {
-    width: 25vw;
-  }
+
 
     .hero__video {
     height: 100vh;
@@ -1297,6 +1295,10 @@ button,
     .section-head {
       max-width: 87vw;
 }
+
+  .hero__logo img {
+    width: 66vw;
+  }
 
 .hero__title > span.hero__title-accent {
   font-size: clamp(2.4rem, 5.4vw, 5rem);  /* чуть меньше, чтобы влезало в одну строку */
@@ -1316,7 +1318,7 @@ button,
   }
 
   .hero__logo img {
-    width: 25vw;
+    width: 66vw;
   }
   
 
@@ -1341,7 +1343,7 @@ button,
   }
 
   .hero__logo img {
-    width: 25vw;
+    width: 66vw;
   }
 
     .hero {
